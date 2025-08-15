@@ -1,0 +1,105 @@
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #74abe2, #5563de);
+    color: #fff;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    padding: 20px;
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+.weather-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(8px);
+    border-radius: 15px;
+    padding: 20px;
+    margin: 30px auto;
+    width: 90%;
+    max-width: 400px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.search-container {
+    margin-bottom: 20px;
+}
+
+input {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    width: 70%;
+    font-size: 1rem;
+}
+
+button {
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    background: #ffcc70;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #ffb347;
+}
+
+.temp {
+    font-size: 2.5rem;
+    margin: 10px 0;
+}
+
+.condition {
+    font-size: 1.2rem;
+    font-style: italic;
+}
+
+.error {
+    color: #ffdddd;
+    background: rgba(255, 0, 0, 0.3);
+    padding: 8px;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+input,
+select,
+button {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+}
+
+input {
+    width: 48%;
+    max-width: 240px;
+}
+
+select {
+    width: 30%;
+    max-width: 140px;
+    margin-left: 6px;
+}
+
+button {
+    margin-left: 6px;
+}
+
+@media (max-width: 480px) {
+
+    input,
+    select,
+    button {
+        width: 100%;
+        margin: 6px 0 0;
+    }
+}
